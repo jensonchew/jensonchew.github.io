@@ -43,7 +43,7 @@ Treat a skill as code. Read `SKILL.md` before it is installed. Prefer a named Gi
 
 Audit badges were not a reliable gate during this campaign. Vercel said skills that received one or more security audits were often not flagged, and that unscanned skills now carry a warning. A Safe badge is a hint. It is not a review.
 
-This is the same structural point as the November note: [telling an agent what to do is not a control](https://jensonchew.github.io/governance/agentic-ai/2026/11/14/structural-controls-for-a-personal-agent.html). On Chippie, a new skill waits for confirmation before it is saved. That does not make a public directory trustworthy. It does stop a casual "install the top skill" from becoming a silent write.
+This is the same structural point as the November note: [telling an agent what to do is not a control](https://jensonchew.github.io/governance/agentic-ai/2026/11/14/structural-controls-for-a-personal-agent.html). On Chippie (my locally hosted simple A.I. assistant), a new skill waits for confirmation before it is saved. That does not make a public directory trustworthy. It does stop a casual "install the top skill" from becoming a silent write.
 
 ## What I will not claim
 
@@ -59,3 +59,7 @@ I am not saying a personal check of one Mac is a community all-clear. If you ins
 - [Vercel security bulletin: malicious agent skills listed on skills.sh](https://vercel.com/kb/bulletin/security-bulletin-malicious-agent-skills-listed-on-skills-sh) (21 Dec 2026)
 - [BleepingComputer, 22 Dec 2026](https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/)
 - Earlier note: [Telling an agent what to do is not a control](https://jensonchew.github.io/governance/agentic-ai/2026/11/14/structural-controls-for-a-personal-agent.html)
+
+## Related reads
+
+- [Same essay on Substack](https://jensonchew.substack.com/p/using-a-coding-agent-is-not-installing)
